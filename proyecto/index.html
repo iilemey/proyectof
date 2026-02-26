@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valética</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+<header>
+    <div class="logo">Valetica</div>
+    <nav>
+        <ul>
+            <li><a onclick="showSection('inicio')">Home</a></li>
+            <li><a onclick="showSection('historia')">Quienes somos</a></li>
+            <li><a onclick="showSection('contacto')">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="inicio" class="section active">
+
+    <!-- HERO -->
+   <div class="hero">
+    <img src="4.jpg" class="hero-img">
+    <div class="hero-overlay">
+        <h1>Ilumina tu espacio<br>con calma</h1>
+    </div>
+</div>
+
+    <!-- INFO DESPUÉS DEL HERO -->
+   <div class="home-info">
+    <div class="home-container">
+
+        <h2>Valetica</h2>
+
+        <p>
+            Creamos velas aromáticas artesanales con dedicación y cuidado,
+            utilizando ingredientes naturales de la más alta calidad.
+        </p>
+
+        <p>
+            Cada vela es una experiencia única diseñada para transformar tu hogar
+            en un refugio de tranquilidad y bienestar.
+        </p>
+
+        <button onclick="showSection('historia')">
+            Conoce nuestra historia
+        </button>
+
+    </div>
+</div>
+
+    <!-- GALERÍA -->
+    <div class="gallery">
+        <img src="1.jpg">
+        <img src="2.jpg">
+        <img src="3.jpg">
+    </div>
+
+    <!-- FRASE -->
+    <div class="quote">
+        <p>
+            "Un aroma puede transformar un momento ordinario en
+            una experiencia extraordinaria"
+        </p>
+    </div>
+
+</section>
+
+<!-- HISTORIA -->
+<section id="historia" class="section historia">
+    <h2>Nuestra historia</h2>
+
+    <div class="historia-content">
+        <div class="text">
+            <h3>Hecho a mano, con amor</h3>
+            <p>
+                Valetica nació de la pasión por crear experiencias acogedoras.
+                Cada vela es cuidadosamente elaborada a mano con ingredientes naturales.
+            </p>
+            <p>
+                Creemos que la iluminación y el aroma tienen el poder
+                de transformar cualquier ambiente en un refugio personal.
+            </p>
+        </div>
+
+        <div class="image">
+            <img src="https://images.unsplash.com/photo-1603006905003-be475563bc59">
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="section contacto">
+
+    <!-- BANNER SUPERIOR -->
+    <div class="contact-banner">
+        <h2>Contacto</h2>
+        <p>
+            Nos encantaría saber de ti. Estamos aquí para responder tus preguntas y ayudarte
+            a encontrar la vela perfecta para tu espacio.
+        </p>
+    </div>
+
+    <!-- CONTENIDO -->
+    <div class="contact-container">
+
+       <div class="contact-card">
+  <h3>
+    <img src="email.png" class="icon">
+    Email
+</h3>
+    <p>hola@valetica.com</p>
+</div>
+
+        <div class="contact-card">
+            <h3>
+                <img src="insta.png" class="icon">
+                Instagram</h3>
+            <p>@valetica</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>
+                <img src="marca.png" class="icon">
+                Ubicación</h3>
+            <p>Taller artesanal en Madrid, España</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>
+                <img src="reloj.png" class="icon">
+                Horario</h3>
+            <p>
+                Lunes a Viernes: 10:00 - 18:00<br>
+                Sábados: 11:00 - 15:00
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h3>Valetica</h3>
+    <p>Velas aromáticas artesanales hechas con amor</p>
+    <small>© 2026 Valetica. Todos los derechos reservados.</small>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  lucide.createIcons();
+</script>
+</body>
+</html>
